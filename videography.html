@@ -253,9 +253,14 @@
 
     .section-title { font-size: 1.75rem; font-weight: 600; margin-bottom: 1rem; }
     .section-subtitle { color: var(--text-muted); font-size: 1.05rem; max-width: 750px; margin-bottom: 2.5rem; }
+    
 
     .grid-2 { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
     @media (min-width: 768px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+    @media (max-width: 768px) { .grid-3 { grid-template-columns: 1fr; } }
+
 
     .card {
       background-color: var(--bg-surface);
@@ -694,45 +699,45 @@
     </section>
 
     <!-- 2. PRODUCTION WORKFLOW SECTION -->
-    <section id="production" class="section">
-      <h2 class="section-title">Production Workflow & Motion Strategy</h2>
-      <p class="section-subtitle">I combine effective writing, intentional camera movement, snappy pacing, clear audio, and unified color direction to elevate brand stories and other narratives.</p>
+<section id="production" class="section">
+  <h2 class="section-title">Production Workflow & Motion Strategy</h2>
+  <p class="section-subtitle">I combine effective writing, intentional camera movement, snappy pacing, clear audio, and unified color direction to elevate brand stories and other narratives.</p>
 
-      <div class="grid-2">
-        <article class="card">
-          <h3 style="color: var(--accent);">1. Pre-Production</h3>
-          <p>I plan each shoot to fully utilize the available equipment and crew members, as well as responsibly allocate resources during that project.</p>
-          <ul>
-            <li>Project budget creation and review</li>
-            <li>Screenplay or Script</li>
-            <li>shot list, and storyboards</li>
-          </ul>
-        </article>
-          
-        <div class="grid-2">
-        <article class="card">
-          <h3 style="color: var(--accent);">2. Production</h3>
-          <p>My on-set strategies used to capture visual narrative content are built around capturing as much quality material as I can in a short amount of time. </p>
-          <ul>
-            <li>Multi-camera setups for medium and tight shots</li>
-            <li>Three-point lighting setups for interview subjects</li>
-            <li>B-roll capture focusing on product interaction and team workflows</li>
-            <li>Dynamic audio recording and noise floor management</li>
-          </ul>
-        </article>
+  <div class="grid-3">
+    <article class="card">
+      <h3 style="color: var(--accent);">1. Pre-Production</h3>
+      <p>I plan each shoot to fully utilize the available equipment and crew members, as well as responsibly allocate resources during that project.</p>
+      <ul>
+        <li>Project budget creation and review</li>
+        <li>Screenplay or Script</li>
+        <li>shot list, and storyboards</li>
+      </ul>
+    </article>
 
-        <article class="card">
-          <h3 style="color: #ffffff;">3. Post-Production</h3>
-          <p>My post-production process is where I put everything together to achieve a smooth, visualy and audibly appealing product.</p>
-          <ul>
-            <li>Footage splicing and assembly</li>
-            <li>Sound mixing and audio editing</li>
-            <li>Any visual effects or lower-thirds and title animation rendering</li>
-            <li>DaVinci Resolve node-based color grading for unified look or brand tones</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+    <article class="card">
+      <h3 style="color: var(--accent);">2. Production</h3>
+      <p>My on-set strategies used to capture visual narrative content are built around capturing as much quality material as I can in a short amount of time.</p>
+      <ul>
+        <li>Multi-camera setups for medium and tight shots</li>
+        <li>Three-point lighting setups for interview subjects</li>
+        <li>B-roll capture focusing on product interaction and team workflows</li>
+        <li>Dynamic audio recording and noise floor management</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h3 style="color: #ffffff;">3. Post-Production</h3>
+      <p>My post-production process is where I put everything together to achieve a smooth, visually and audibly appealing product.</p>
+      <ul>
+        <li>Footage splicing and assembly</li>
+        <li>Sound mixing and audio editing</li>
+        <li>Any visual effects or lower-thirds and title animation rendering</li>
+        <li>DaVinci Resolve node-based color grading for unified look or brand tones</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
 
   </main>
 
